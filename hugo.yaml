@@ -1,9 +1,29 @@
 # 本番(独自ドメイン jairweb.jp、GitHub Pages で公開)。
 baseURL: "https://jairweb.jp/"
-title: "日本IR協会（JAIR）・MJIR"
-defaultContentLanguage: ja
-locale: ja
 timeZone: Asia/Tokyo
+
+# 多言語: 日本語(既定, URLに接頭辞なし)と英語(/en/)。
+# 翻訳は同じフォルダ・同じ名前に .en を付けたファイルで対応づける(about.html と about.en.html,
+# index.md と index.en.md)。英語版が無いページ・投稿は日本語版のみで、英語側には出力されない。
+defaultContentLanguage: ja
+defaultContentLanguageInSubdir: false
+languages:
+  ja:
+    weight: 1
+    locale: ja
+    label: 日本語
+    title: "日本IR協会（JAIR）・MJIR"
+    params:
+      description: "日本インスティテューショナル・リサーチ協会（JAIR）と大学情報・機関調査研究会（MJIR）の統合サイト"
+      home_title: "JAIR｜日本IR協会"
+  en:
+    weight: 2
+    locale: en
+    label: English
+    title: "Japan Association for Institutional Research (JAIR) / MJIR"
+    params:
+      description: "Official website of the Japan Association for Institutional Research (JAIR) and the Meeting on Japanese Institutional Research (MJIR)."
+      home_title: "JAIR | Japan Association for Institutional Research"
 
 # 旧Jekyll版のURLを維持するため、各ページは front matter の url で出力先を指定している。
 # 一覧ページ(/posts/ など)や分類ページは作らない。
@@ -28,6 +48,9 @@ markup:
   goldmark:
     extensions:
       linkify: false   # 本文中の裸のURL・メールアドレスを自動でリンクにしない(Jekyll版と同じ)
+    renderHooks:
+      link: {useEmbedded: never}    # 多言語サイトでは自動で有効になるリンク変換。既存本文のリンクはそのまま出す
+      image: {useEmbedded: never}
     renderer:
       unsafe: true   # 本文中の生HTMLをそのまま出力する
 
@@ -37,6 +60,16 @@ outputFormats:
   RSS:
     baseName: feed   # /feed.xml (Jekyll版と同じ)
 
+
+# 団体情報(構造化データ JSON-LD と ROR 登録で使う)。日英とも共通。
 params:
-  description: "日本インスティテューショナル・リサーチ協会（JAIR）と大学情報・機関調査研究会（MJIR）の統合サイト"
-  home_title: "JAIR｜日本IR協会"
+  organization:
+    name_ja: "日本インスティテューショナル・リサーチ協会"
+    legal_name_ja: "一般社団法人日本インスティテューショナル・リサーチ協会"
+    name_en: "Japan Association for Institutional Research"
+    abbreviation: "JAIR"
+    corporate_number: "7011005010299"   # 国税庁 法人番号
+    address_ja: "下目黒一丁目１番１４号 コノトラビル7階"
+    address_en: "Conotora Building 7F, 1-1-14 Shimomeguro"
+    # ROR・Wikidata・J-GLOBAL・Researchmap など、団体を第三者が識別しているページのURL。登録できたら追加する。
+    same_as: []

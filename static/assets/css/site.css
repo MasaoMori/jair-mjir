@@ -25,3 +25,8 @@
 .archive li a:hover { color: var(--blue, #007fac); }
 .archive .archive-year { max-height: none; }
 @media (min-width: 761px) { .side .archive { max-height: 70vh; overflow-y: auto; } }
+
+/* 沿革ページ: 本文中のリンクを目立たせる(参考文献・出典など) */
+.history-copy a { color: #006f99; text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+.history-copy a:hover { color: #154774; text-decoration-thickness: 2px; }
+.history-copy a:focus-visible { outline: 3px solid #eea52d; outline-offset: 2px; }

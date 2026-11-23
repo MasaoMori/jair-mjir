@@ -1,5 +1,7 @@
 # jair-mjir — JAIR・MJIR 統合サイト(Hugo版)
 
+> 英語版(`/en/`)を自分のPCで確認する手順は [docs/preview-english-site.md](docs/preview-english-site.md) を参照。
+
 ## サイトの更新方法
 
 投稿(お知らせ)やページを追加・修正して、`main` ブランチに反映すると、GitHub Actions が自動でサイトをビルドして公開する(数分かかる)。
@@ -105,6 +107,32 @@ news_category: "mjir"
 - 投稿は、トップの「お知らせ」(最新10件)、`/news/`、投稿のアーカイブ、`/feed.xml` に**自動で**載る。一覧を手で直す必要はない。
 - `layout` や `url` は書かない(投稿用のレイアウトは自動で使われる)。
 
+### 日本語版・英語版の両方で投稿する(日本語だけの投稿もできる)
+投稿は、同じフォルダに `index.md`(日本語)と `index.en.md`(英語)を置くと、日本語サイトと英語サイト(`/en/`)の両方に出る。**日本語版だけの投稿もできる**(`index.en.md` を作らなければ、日本語サイトにだけ出る)。
+
+```
+content/posts/mjir2027-call/
+├── index.md        ← 日本語版 → /2026/12/01/mjir2027-call/
+├── index.en.md     ← 英語版   → /en/2026/12/01/mjir2027-call/
+└── flyer.pdf       ← 添付ファイル(日英で共有。どちらの本文からも flyer.pdf で指せる)
+```
+
+ひな形はスクリプトで作れる。
+
+```bash
+python3 scripts/new_post.py mjir2027-call                # 日本語版 + 英語版(下書き)
+python3 scripts/new_post.py mjir2027-call --ja-only      # 日本語版だけ
+python3 scripts/new_post.py mjir2027-call --en-only      # 日本語版だけ作ってあるものに、英語版を足す
+python3 scripts/new_post.py mjir2027-call -c recruit --date 2026-12-01 --no-draft
+```
+
+- 2つのファイルの **`date` は必ず同じ**にする(公開URLの日付と、日英の対応づけに使う)。スクリプトは自動で同じにする。
+- 英語版の front matter は、`title` だけ英語にして、残りは日本語版と同じでよい(`news_category` は共通)。
+- 日英の対応は、フォルダ内の `index.md` と `index.en.md` という**ファイル名**で決まる。ページの上の「English / 日本語」のリンクは、対応する版があればその版へ、無ければ相手言語のトップへ行く。
+- 英語版が無い投稿は、英語サイトのお知らせ一覧・RSS(`/en/feed.xml`)には出ない(日本語サイトには出る)。
+- 旧サイトから移した平らな投稿(`2024-11-14-jair-3591.md` など)に英語版を足すときは、同じ場所に `2024-11-14-jair-3591.en.md` を作り、front matter に `url: "/en/2024/11/14/好きな英数字の名前/"` と日本語版と同じ `date` を書く。
+- スクリプトを使わず GitHub 上で作るときは、`index.md` と `index.en.md` の2つを作る(`--ja-only` に当たるときは `index.md` だけ)。
+
 ### 固定ページを追加する
 `content/pages/` に、フォルダ名が公開URLになるフォルダを作り、その中に `index.md` を置く。
 
@@ -125,6 +153,8 @@ nav_section: "about"
 - メニューやフッターに載せるリンクは `data/navigation.yml` を編集する。ページを作るだけではメニューには出ない。
 - HTMLで組んだデザインページ(`/about/` や `/membership/` のような形)にしたいときは、`index.html` にして、front matter に `layout: "native"` を足す(`content/pages/about.html` を参考にする)。
 - トップの見出し・MJIRの告知バナー・「日本IR協会について」・論文集の案内は `data/home.yml`。
+- 英語版のページは、日本語版と同じ場所に `名前.en.md`(`index.en.md`、`about.en.html` など)を置く。front matter には、英語の `title`、英語の公開URL(`url: "/en/…/"`、`/en/` で始める)、`nav_section`(日本語版と同じ値)を書く。本文中のサイト内リンクも `/en/…` で書く。英語版が無いページは、日本語版だけが公開される。
+- 英語のメニュー・フッター・トップは `data/navigation_en.yml` / `data/home_en.yml` / `data/news_categories_en.yml`、画面の定型文(「お知らせ」「メニュー」など)は `i18n/ja.yaml` と `i18n/en.yaml`。日本語版のファイルを変えたら、英語版も合わせて直す。
 
 ### 画像・PDFを載せる
 投稿やページのフォルダに、ファイルをそのまま置く。本文では**ファイル名だけ**で指す。
@@ -142,6 +172,15 @@ nav_section: "about"
 旧サイトから移したものは、まだ平らなファイル(`content/posts/2012-08-13-mjir-371.md` など)で、公開URLは front matter の `url` で決めている。そのまま `content/posts/` または `content/pages/` の該当ファイルを開いて編集する。見つけにくいときは、題名や `url` で検索する。**公開URLは変えない**(旧URLからのリンクが切れるため)。
 旧サイトの画像・PDFは `static/wp-content/uploads/` にあり、本文から `/wp-content/uploads/…` で指している。
 
+## 英語版と ROR(Research Organization Registry)登録
+
+サイトは日本語(`/`)と英語(`/en/`)の2言語。英語の団体名は **Japan Association for Institutional Research (JAIR)**(定款第1条・ロゴと同じ)。
+
+- 団体情報(日英の名称・法人番号・所在地)は `hugo.yaml` の `params.organization` にあり、各トップページに schema.org の JSON-LD(`Organization` / `WebSite`)として出力される(`layouts/_partials/structured-data.html`)。所在地の英文表記を直すときは、`params.organization.address_en`、`i18n/en.yaml` の `footer_address`、`content/pages/jair-127.en.md`・`jair-3244.en.md`・`jair-3688.en.md` をそろえて直す。
+- 各ページに `hreflang` と `lang` が付き、`/sitemap.xml` は日英の2つのサイトマップ(`/ja/sitemap.xml`、`/en/sitemap.xml`)をまとめる。
+- ROR に登録されたら、ROR のURL(`https://ror.org/…`)や Wikidata などを `params.organization.same_as` に追加する。
+  登録の申請は ROR のフォームから行う(審査は ROR 側。サイトの作りだけで自動的に認証されるわけではない)。申請では、このサイトの英語の About(`/en/about-jair/`)・組織(`/en/organization/`)・所在地(`/en/address/`)を根拠のURLとして示せる。
+
 ## このサイトについて
 
 日本インスティテューショナル・リサーチ協会(JAIR、jairweb.jp)と大学情報・機関調査研究会(MJIR、mjir.info)の公開コンテンツを1つの Hugo サイトにまとめたもの。
@@ -149,7 +188,7 @@ nav_section: "about"
 
 - 内容: 投稿89件(`content/posts`)、固定ページ106件(`content/pages`)、メディア(`static/wp-content/uploads`)。
 - 旧URL: Jekyll版と同じ。旧サイトから移したページは、front matter の `url` で公開URLを指定している。新しく作るページは `hugo.yaml` の `permalinks` で決まる(投稿は `/年/月/日/フォルダ名/`、固定ページは `/フォルダ名/`)。一覧ページ(`/posts/` など)や分類ページは作らない。
-- 設定は `hugo.yaml`、ナビは `data/navigation.yml`、トップの手入力部分は `data/home.yml`、お知らせの分類は `data/news_categories.yml`。
+- 言語は日本語(既定)と英語(`/en/`)。設定は `hugo.yaml`、ナビは `data/navigation.yml`(英語は `data/navigation_en.yml`)、トップの手入力部分は `data/home.yml`、お知らせの分類は `data/news_categories.yml`。
 - テンプレートは `layouts/`(`baseof` / `home` / `page` / `posts/page`(投稿)/ `native`(手書きHTMLのページ)、部品は `_partials/`、`_shortcodes/` はお知らせ一覧の差し込み用)。
 
 ## ローカルでの確認

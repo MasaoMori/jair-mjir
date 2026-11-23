@@ -1,0 +1,19 @@
+# English top page (counterpart of home.yml)
+heading: "Connecting people in IR with<br> knowledge and practice."
+lead: "Institutional research that supports university decision-making and the improvement of education."
+feature:
+  url: "/en/meetings/"
+  top: "65th Regular Seminar"
+  heading: "65th Regular Seminar<br>Sophia University (Yotsuya)"
+  sub: "Hybrid format: December 19, 2026"
+  bottom: "Hybrid format, with an informal get-together"
+about:
+  title: "About JAIR"
+  text: "JAIR is an academic association that promotes cooperation and exchange among people engaged in the research and practice of institutional research (IR), and shares knowledge and findings."
+  link: "Our mission and activities →"
+publication:
+  url: "https://www.jstage.jst.go.jp/browse/mjir/14/0/_contents/-char/en"
+  mark: "MJIR"
+  year: "2025"
+  vol: "VOL. 14"
+  title: "MJIR 2025<br> Proceedings"

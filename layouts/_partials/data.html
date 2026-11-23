@@ -1,0 +1,4 @@
+{{- /* 表示言語に合ったデータファイルを返す。日本語は data/<名前>.yml、英語は data/<名前>_en.yml。 */ -}}
+{{- $key := . -}}
+{{- if ne site.Language.Lang "ja" }}{{ $key = printf "%s_%s" . site.Language.Lang }}{{ end -}}
+{{- return (index hugo.Data $key) -}}

@@ -1,5 +1,6 @@
 {{- /* 本文中の「/」で始まるリンク・画像(href, src, srcset)に baseURL のパスを付ける。「//」(プロトコル相対)には付けない。 */ -}}
-{{- $b := strings.TrimSuffix "/" site.Home.RelPermalink -}}
+{{- /* baseURL のパス部分(言語の接頭辞 /en/ は含めない。英語ページの本文リンクは /en/… と書く) */ -}}
+{{- $b := strings.TrimSuffix "/" (urls.Parse site.BaseURL).Path -}}
 {{- $h := . | string -}}
 {{- if $b -}}
   {{- $h = $h | replaceRE `(href|src|srcset)="/([^/])` (printf `${1}="%s/${2}` $b) -}}

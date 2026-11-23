@@ -11,9 +11,16 @@
   <title>{{ $title }} | {{ site.Title }}</title>
   <meta name="description" content="{{ $desc }}">
   <link rel="canonical" href="{{ .Permalink }}">
+  {{- /* 言語の切り替え先(翻訳があるページだけ)。検索エンジンに日英の対応を伝える */ -}}
+  {{- if .Translations }}
+  <link rel="alternate" hreflang="{{ site.Language.Lang }}" href="{{ .Permalink }}">
+  {{- range .Translations }}
+  <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+  {{- end }}
+  {{- end }}
   <meta property="og:title" content="{{ $title }}">
   <meta property="og:description" content="{{ $desc }}">
-  <meta property="og:locale" content="ja">
+  <meta property="og:locale" content="{{ cond (eq site.Language.Lang "ja") "ja_JP" "en_US" }}">
   <meta property="og:url" content="{{ .Permalink }}">
   <meta property="og:site_name" content="{{ site.Title }}">
   <meta property="og:type" content="{{ if eq .Type "posts" }}article{{ else }}website{{ end }}">
@@ -32,4 +39,5 @@
   {{- end }}
   <script src="{{ "assets/js/navigation.js" | relURL }}" defer></script>
   <script src="{{ "assets/js/news-filter.js" | relURL }}" defer></script>
+  {{- partial "structured-data.html" . }}
 </head>

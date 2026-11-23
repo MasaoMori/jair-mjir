@@ -1,0 +1,57 @@
+# English navigation (counterpart of navigation.yml). Internal URLs start with /en/.
+utility: {title: "Contact", url: "/en/contact/"}
+items:
+  - {key: home, title: "Home", url: "/en/"}
+  - key: about
+    title: "About JAIR"
+    url: "/en/about/"
+    lead: "Our purpose, organization and activities."
+    links:
+      - {title: "What is JAIR?", url: "/en/about-jair/"}
+      - {title: "History", url: "/en/history/"}
+      - {title: "Articles of Incorporation", url: "/en/bylaws/"}
+      - {title: "Organization", url: "/en/organization/"}
+      - {title: "Achievements", url: "/en/achievements/"}
+      - {title: "Privacy Policy", url: "/en/privacy-policy/"}
+  - key: meetings
+    title: "Seminars"
+    url: "/en/meetings/"
+    lead: "Regular seminars and past activities."
+    links:
+      - {title: "Seminar schedule", url: "/en/meetings/"}
+      - {title: "MJIR", url: "/en/conference/"}
+  - key: conference
+    title: "MJIR"
+    url: "/en/conference/"
+    lead: "From event information and calls for papers to past meetings."
+    links:
+      - {title: "About MJIR", url: "/en/conference/#mjir-intro"}
+      - {title: "MJIR2026 conference site (Japanese)", url: "https://mjir2026.jairweb.jp/home", external: true}
+      - {title: "Past meetings", url: "/en/mjir-history/"}
+      - {title: "Proceedings", url: "/en/archive/"}
+  - key: members
+    title: "For members"
+    url: "/en/members/"
+    lead: "Procedures for updating your details, paying dues and withdrawing."
+    links:
+      - {title: "Update your details", url: "/en/members/#member-update"}
+      - {title: "Membership fees", url: "/en/members/#member-fees"}
+      - {title: "Withdrawal", url: "/en/members/#member-leave"}
+      - {title: "Other member inquiries", url: "/en/members/#member-contact"}
+  - {key: membership, title: "Join JAIR", url: "/en/membership/"}
+footer:
+  main:
+    - {title: "About JAIR", url: "/en/about/"}
+    - {title: "Seminars", url: "/en/meetings/"}
+    - {title: "MJIR", url: "/en/conference/"}
+    - {title: "Proceedings", url: "/en/archive/"}
+    - {title: "News", url: "/en/news/"}
+    - {title: "Join JAIR", url: "/en/membership/"}
+  support:
+    - {title: "For members", url: "/en/members/"}
+    - {title: "Contact", url: "/en/contact/"}
+    - {title: "Privacy Policy", url: "/en/privacy-policy/"}
+    - {title: "Site map", url: "/en/sitemap/"}
+  legacy:
+    - {title: "Former JAIR site ↗", url: "https://jairweb.jp/"}
+    - {title: "Former MJIR site ↗", url: "https://mjir.info/"}

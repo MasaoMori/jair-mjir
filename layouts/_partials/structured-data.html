@@ -1,0 +1,27 @@
+{{- /* 検索エンジン・ROR(Research Organization Registry)などが団体を機械的に識別できるよう、schema.org の JSON-LD を出す。
+       団体情報は hugo.yaml の params.organization に書く。 */ -}}
+{{- $o := site.Params.organization -}}
+{{- $lang := site.Language.Lang -}}
+{{- $base := (urls.Parse site.BaseURL).String -}}
+{{- if .IsHome -}}
+{{- $org := dict
+  "@type" "Organization"
+  "@id" (printf "%s#organization" $base)
+  "name" (cond (eq $lang "ja") $o.name_ja $o.name_en)
+  "alternateName" (slice (cond (eq $lang "ja") $o.name_en $o.name_ja) $o.abbreviation)
+  "legalName" $o.legal_name_ja
+  "url" $base
+  "logo" (absURL "assets/img/jair-logo-pc.svg")
+  "description" site.Params.description
+  "address" (dict "@type" "PostalAddress" "streetAddress" (cond (eq $lang "ja") $o.address_ja $o.address_en) "addressLocality" (cond (eq $lang "ja") "目黒区" "Meguro-ku") "addressRegion" (cond (eq $lang "ja") "東京都" "Tokyo") "addressCountry" "JP")
+  "identifier" (dict "@type" "PropertyValue" "propertyID" "Corporate Number (Japan)" "value" $o.corporate_number)
+  "knowsAbout" (slice "Institutional Research" "Higher education" "Data analytics for universities")
+  "inLanguage" (slice "ja" "en")
+-}}
+{{- with $o.same_as }}{{ $org = merge $org (dict "sameAs" .) }}{{ end -}}
+{{- $site := dict "@type" "WebSite" "@id" (printf "%s#website" $base) "name" site.Title "url" .Permalink "inLanguage" $lang "publisher" (dict "@id" (printf "%s#organization" $base)) -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" (slice $org $site) | jsonify (dict "indent" "  ") | safeJS }}</script>
+{{- else if eq .Type "posts" -}}
+{{- $art := dict "@context" "https://schema.org" "@type" "NewsArticle" "headline" .Title "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00") "inLanguage" $lang "mainEntityOfPage" .Permalink "publisher" (dict "@type" "Organization" "name" (cond (eq $lang "ja") $o.name_ja $o.name_en) "url" $base) -}}
+<script type="application/ld+json">{{ $art | jsonify | safeJS }}</script>
+{{- end -}}

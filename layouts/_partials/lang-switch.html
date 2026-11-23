@@ -1,0 +1,8 @@
+{{- /* もう一方の言語の同じページへのリンク。翻訳が無いときは、その言語のトップページへ。 */ -}}
+{{- $page := . -}}
+{{- range site.Home.Translations -}}
+  {{- $lang := .Language.Lang -}}
+  {{- $target := .RelPermalink -}}
+  {{- range $page.Translations }}{{ if eq .Language.Lang $lang }}{{ $target = .RelPermalink }}{{ end }}{{ end -}}
+  <a class="jn-lang" href="{{ $target }}" lang="{{ $lang }}" hreflang="{{ $lang }}">{{ .Language.Label }}</a>
+{{- end -}}

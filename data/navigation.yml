@@ -8,6 +8,7 @@ items:
     lead: "協会の目的・組織と、活動のご案内。"
     links:
       - {title: "日本IR協会とは", url: "/日本ir協会とは/"}
+      - {title: "沿革", url: "/history/"}
       - {title: "定款", url: "/定款/"}
       - {title: "組織", url: "/organization/"}
       - {title: "これまでの実績", url: "/これまでの実績/"}
