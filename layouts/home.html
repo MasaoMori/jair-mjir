@@ -2,7 +2,7 @@
 {{- $d := hugo.Data.home -}}
 <section class="portal" aria-labelledby="portal-title"><div class="wrap"><div class="portal-grid">
   <div class="portal-heading"><h1 id="portal-title">{{ $d.heading | safeHTML }}</h1><p>{{ $d.lead | safeHTML }}</p></div>
-  <a class="feature-banner" href="{{ if strings.HasPrefix $d.feature.url "/" }}{{ strings.TrimPrefix "/" $d.feature.url | relURL }}{{ else }}{{ $d.feature.url }}{{ end }}"><div class="feature-top"><span>{{ $d.feature.top | safeHTML }}</span><span aria-hidden="true"></span></div><div class="feature-body"><p class="feature-mark" aria-hidden="true">MJIR</p><h2>{{ $d.feature.heading | safeHTML }}</h2><p>{{ $d.feature.sub | safeHTML }}</p></div><div class="feature-bottom"><strong>{{ $d.feature.bottom | safeHTML }}</strong><span>開催案内を見る <b aria-hidden="true">→</b></span></div></a>
+  <a class="feature-banner" href="{{ if strings.HasPrefix $d.feature.url "/" }}{{ strings.TrimPrefix "/" $d.feature.url | relURL }}{{ else }}{{ $d.feature.url }}{{ end }}"><div class="feature-top"><span>{{ $d.feature.top | safeHTML }}</span><span aria-hidden="true"></span></div><div class="feature-body"><p class="feature-mark" aria-hidden="true">JAIR</p><h2>{{ $d.feature.heading | safeHTML }}</h2><p>{{ $d.feature.sub | safeHTML }}</p></div><div class="feature-bottom"><strong>{{ $d.feature.bottom | safeHTML }}</strong><span>開催案内を見る <b aria-hidden="true">→</b></span></div></a>
 </div></div></section>
 <div class="wrap content"><section class="news"><div class="section-head"><h2>お知らせ</h2><a href="{{ "news/" | relURL }}">一覧を見る →</a></div>
   <div class="jair-category-news" data-limit="10">{{ partial "news-filter.html" . }}
