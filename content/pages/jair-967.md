@@ -12,211 +12,107 @@ nav_section: "meetings"
 研究発表や事例紹介に加えて、相談や議論したいテーマについての意見交換も行っています。\
 参加を希望される方は、E-mailでの案内またはSlackのチャンネルにて、会場情報やZoomのURLをご確認のうえ、ご参加ください。
 
-研究会にて発表や相談を希望されるかたは、こちらの<a href="https://docs.google.com/forms/d/e/1FAIpQLScDIo3rO-VZ6taAWuzR28wiK9w72dhgrPEtHVecplSX6zFnSQ/viewform?usp=header" target="_blank" rel="noreferrer noopener"><strong>フォーム</strong></a>から申し込みをお願いします。
+研究会にて発表や相談を希望されるかたは、こちらの<a href="https://docs.google.com/forms/d/14AaedqVVVzyUvbX60Uj6QaEiDzYXUcNCvKKnVcJ1xt8/viewform?edit_requested=true" target="_blank" rel="noreferrer noopener"><strong>フォーム</strong></a>から申し込みをお願いします。
 
 ### 2026年度
 
-オンラインと対面を併用した、ハイブリッド形式で開催を予定しています。\
-会場は調整が済み次第、更新します。　 <strong>最終更新 2026年6月12日</strong>
+対面とオンラインを併用するハイブリッド形式で開催を予定しています。
 
-<figure>
-<table>
-<colgroup>
-<col style="width: 33%" />
-<col style="width: 33%" />
-<col style="width: 33%" />
-</colgroup>
-<thead>
-<tr>
-<th>回次</th>
-<th>日程</th>
-<th>会場</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>第62回<br />
-共催：淑徳大学<br />
-（同日に総会を開催予定）</td>
-<td>2026年6月13日(土)</td>
-<td>淑徳大学東京キャンパス<br />
-（東京都板橋区）</td>
-</tr>
-<tr>
-<td>第63回</td>
-<td>2026年8月22日(土)</td>
-<td>東北学院大学</td>
-</tr>
-<tr>
-<td>第64回</td>
-<td>2026年10月10日(土)</td>
-<td>関西大学梅田キャンパス</td>
-</tr>
-<tr>
-<td><a href="https://mjir2026.jairweb.jp/" target="_blank" rel="noopener">MJIR2026</a><br />
-https://mjir2026.jairweb.jp/</td>
-<td>2026年11月7日(土)・8日(日)<br />
-2026年11月13日(土)・14日(日)※予定</td>
-<td>公立千歳科学技術大学<br />
-（北海道千歳市）</td>
-</tr>
-<tr>
-<td>第65回</td>
-<td>2026年12月19日(土)</td>
-<td>上智大学</td>
-</tr>
-<tr>
-<td>第66回</td>
-<td>2027年3月20日(土)</td>
-<td>電気通信大学（予定）</td>
-</tr>
-</tbody>
-</table>
-</figure>
+最終更新　2026年12月1日
 
-### 2025年度
+<style>
+.jair-program-2026 .jair-meeting { margin: 1em 0; padding: 1em; border: 1px solid #d2e0ea; border-radius: 4px; overflow-wrap: anywhere; }
+.jair-program-2026 .jair-meeting h4 { margin: 0; padding: .5em .75em; background: #edf5fa; color: #18466e; font-size: 1.1em; }
+.jair-program-2026 .jair-meeting-heading { display: flex; flex-wrap: wrap; gap: .2em 1em; align-items: baseline; }
+.jair-program-2026 .jair-meeting-when, .jair-program-2026 .jair-meeting-venue { font-size: .86em; font-weight: 400; }
+.jair-program-2026 .jair-meeting p { margin: .6em 0; }
+.jair-program-2026 .jair-meeting dl { margin: .8em 0 0; }
+.jair-program-2026 .jair-meeting dt { margin: 0 0 .15em; font-weight: 700; }
+.jair-program-2026 .jair-meeting dd { margin: 0; }
+.jair-program-2026 .jair-meeting dd + dt { margin-top: .7em; border-top: 1px solid #dce6ed; padding-top: .7em; }
+</style>
 
-<figure>
-<table>
-<colgroup>
-<col style="width: 33%" />
-<col style="width: 33%" />
-<col style="width: 33%" />
-</colgroup>
-<thead>
-<tr>
-<th>回次</th>
-<th>日程</th>
-<th>会場・開催形式</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>第57回<br />
-（同日に総会を開催）</td>
-<td>2025年6月14日(土)</td>
-<td>対面＋オンライン</td>
-</tr>
-<tr>
-<td>第58回</td>
-<td>2025年8月2日(土)</td>
-<td>東北学院大学 五橋キャンパス（仙台市若林区）</td>
-</tr>
-<tr>
-<td>第59回</td>
-<td>2025年10月11日(土)</td>
-<td> </td>
-</tr>
-<tr>
-<td><a href="/conference/">MJIR2025</a></td>
-<td>2025年11月7日(金)～11月9日(日)</td>
-<td>麻布大学にて開催</td>
-</tr>
-<tr>
-<td>第60回</td>
-<td>2025年12月20日(土)</td>
-<td>上智大学（四谷キャンパス）</td>
-</tr>
-<tr>
-<td>第61回</td>
-<td>2026年3月21日(土)</td>
-<td> </td>
-</tr>
-</tbody>
-</table>
-</figure>
+<div class="jair-program-2026">
+<section class="jair-meeting">
+<h4 class="jair-meeting-heading">
+  <span>第62回定例研究会</span>
+  <span class="jair-meeting-when"><time datetime="2026-06-13">2026年6月13日（土）</time> 15:00–17:00</span>
+  <span class="jair-meeting-venue">淑徳大学東京キャンパス（東京都板橋区）</span>
+</h4>
+<p>共催：淑徳大学（同日に総会を開催予定としてご案内）</p>
+<dl>
+  <dt>淑徳大学におけるIR事例（高等教育研究開発センター中心に）</dt>
+  <dd>杉原 亨（淑徳大学 高等教育研究開発センター）</dd>
+  <dt>全学共通基礎教育科目（S-BASIC）の成績平準化とIRを活用した授業改善・意思決定支援について</dt>
+  <dd>杉原 亨、今村 亮太、古関那 由多（淑徳大学）</dd>
+  <dt>入学試験とIR</dt>
+  <dd>西山 慶太（専修大学）</dd>
+</dl>
+</section>
 
-### 2024年度
+<section class="jair-meeting">
+<h4 class="jair-meeting-heading">
+  <span>第63回定例研究会</span>
+  <span class="jair-meeting-when"><time datetime="2026-08-22">2026年8月22日（土）</time> 15:00–17:00</span>
+  <span class="jair-meeting-venue">東北学院大学</span>
+</h4>
+<dl>
+  <dt>大学教育の設計原理を問い直す</dt>
+  <dd>田中 智麻（宮城大学）</dd>
+  <dt>eポートフォリオによる学修成果の可視化コンソーシアムの活動と第6回フォーラムのご案内</dt>
+  <dd>大石 哲也（九州工業大学）</dd>
+  <dt>THEインパクトレイティング2027について</dt>
+  <dd>相生 芳晴（上智大学）</dd>
+</dl>
+</section>
 
-<figure>
-<table>
-<colgroup>
-<col style="width: 33%" />
-<col style="width: 33%" />
-<col style="width: 33%" />
-</colgroup>
-<thead>
-<tr>
-<th>回次</th>
-<th>日程</th>
-<th>会場</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>第52回<br />
-（同日に総会を開催）</td>
-<td>2024年6月1日(土)</td>
-<td> </td>
-</tr>
-<tr>
-<td>第53回</td>
-<td>2024年8月3日(土)</td>
-<td>淑徳大学東京キャンパス<br />
-（東京都板橋区）</td>
-</tr>
-<tr>
-<td>第54回</td>
-<td>2024年10月12日(土)</td>
-<td> </td>
-</tr>
-<tr>
-<td>MJIR2024</td>
-<td>2024年11月8日(金)〜10日(日)</td>
-<td>関西大学梅田キャンパス<br />
-（大阪市北区）</td>
-</tr>
-<tr>
-<td>第55回</td>
-<td>2024年12月21日(土)</td>
-<td> </td>
-</tr>
-<tr>
-<td>第56回</td>
-<td>2025年3月22日(土)</td>
-<td> </td>
-</tr>
-</tbody>
-</table>
-</figure>
+<section class="jair-meeting">
+<h4 class="jair-meeting-heading">
+  <span>第64回定例研究会</span>
+  <span class="jair-meeting-when"><time datetime="2026-10-10">2026年10月10日（土）</time> 15:00–17:00</span>
+  <span class="jair-meeting-venue">関西大学梅田キャンパス</span>
+</h4>
+<p><strong>テーマ「IR業務における生成AI活用」</strong></p>
+<dl>
+  <dt>AIを開発支援に用いた大学事務チャットボットの構築</dt>
+  <dd>稲倉 恒法（東京科学大学）</dd>
+  <dt>AIと対話して回答するBPMツール「Ranabase」の紹介と実演</dt>
+  <dd>今井 匠太朗（東京科学大学）</dd>
+  <dd>水原 正（株式会社ユニリタ）</dd>
+  <dt>AI Readyに向けたデータマネジメント、MDMとは？</dt>
+  <dd>水原 正（株式会社データ総研）</dd>
+</dl>
+</section>
 
-### 2023年度
+<section class="jair-meeting">
+<h4><a href="https://mjir2026.jairweb.jp/">MJIR2026</a></h4>
+<p>11月7日（土）・8日（日）｜公立千歳科学技術大学（北海道千歳市）<br>11月13日（金）・14日（土）｜オンライン開催</p>
+</section>
+<section class="jair-meeting">
+<h4 class="jair-meeting-heading" id="meeting-65">
+  <span>第65回定例研究会</span>
+  <span class="jair-meeting-when"><time datetime="2026-12-19">2026年12月19日（土）</time> 15:00–17:00</span>
+  <span class="jair-meeting-venue">上智大学</span>
+</h4>
+<dl>
+  <dt>IRの疑問解消を支援するAIアシスタントについて</dt>
+  <dd>中山 伸朗（東京都立産業技術大学院大学・東京科学大学）</dd>
+  <dt>IRにおける知識生成と研究の新たな射程― 生成AIとの協働から考えるパラダイムシフトの可能性 ―</dt>
+  <dd>西山 慶太（専修大学）</dd>
+  <dt>ChatGPT Workを使ったPHP対応方針の検討と、Workを駆使したエビデンス調査・評価の話</dt>
+  <dd>相生 芳晴（上智大学）</dd>
+</dl>
+</section>
 
-<figure>
-<table>
-<thead>
-<tr>
-<th>回次</th>
-<th>日程</th>
-<th>会場</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>第47回</td>
-<td>2023年5月27日(土)</td>
-<td> </td>
-</tr>
-<tr>
-<td>第48回</td>
-<td>2023年7月29日(土)</td>
-<td>東京工業大学</td>
-</tr>
-<tr>
-<td>第49回</td>
-<td>2023年10月7日(土)</td>
-<td>東北学院大学 五橋キャンパス（仙台市若林区）</td>
-</tr>
-<tr>
-<td>第50回</td>
-<td>2023年12月16日(土)</td>
-<td> </td>
-</tr>
-<tr>
-<td>第51回</td>
-<td>2024年3月23日(土)</td>
-<td> </td>
-</tr>
-</tbody>
-</table>
-</figure>
+<section class="jair-meeting">
+<h4 class="jair-meeting-heading">
+  <span>第66回定例研究会</span>
+  <span class="jair-meeting-when"><time datetime="2027-03-20">2027年3月20日（土）</time> 15:00–17:00</span>
+  <span class="jair-meeting-venue">電気通信大学（予定）</span>
+</h4>
+<p>発表プログラムは後日掲載します。</p>
+</section>
+
+</div>
+
+[過去の研究会日程](/meetings-archive/)
