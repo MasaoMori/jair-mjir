@@ -21,7 +21,7 @@
   align-items: baseline;
   gap: 5px 20px;
 }
-#main .dated-title time {
+#main .dated-title :is(time, .update-date) {
   margin-left: auto;
   color: #53677e;
   font-size: 14px;
@@ -33,7 +33,7 @@
   #main :is(.content-hero, .author-hero, .jm-hero) h1 { font-size: 22px; }
   #main > .entry-body h2 { font-size: 18px; }
   #main .dated-title { flex-direction: column; align-items: stretch; }
-  #main .dated-title time { margin-left: 0; font-size: 13px; }
+  #main .dated-title :is(time, .update-date) { margin-left: 0; font-size: 13px; }
 }
 
 /* 入会案内は専用スタイルの優先指定に合わせる */

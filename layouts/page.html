@@ -1,8 +1,14 @@
 {{ define "main" }}
 <div class="wrap breadcrumbs"><a href="{{ site.Home.RelPermalink }}">JAIR</a><span>/</span>{{ .Title }}</div>
-<header class="wrap content-hero{{ with .Params.updated }} dated-title{{ end }}">
-  <h1>{{ .Title }}</h1>
-  {{ with .Params.updated }}<time datetime="{{ . }}">最終更新日：{{ time.Format "2006年1月2日" . }}</time>{{ end }}
-</header>
-<article class="wrap content-section entry-body">{{ partial "content.html" .Content }}</article>
+{{- $body := .Content -}}
+{{- $stamp := "" -}}
+{{- if eq .Params.wp_id "967" -}}
+  {{- /* 研究会日程の既存の更新日だけを、表記を保って見出しに移す。 */ -}}
+  {{- range findRE `<p>最終更新　[0-9]{4}年[0-9]{1,2}月[0-9]{1,2}日</p>` $body 1 -}}
+    {{- $stamp = . | plainify | strings.TrimSpace -}}
+    {{- $body = replace $body . "" 1 -}}
+  {{- end -}}
+{{- end -}}
+<header class="wrap content-hero{{ if $stamp }} dated-title{{ end }}"><h1>{{ .Title }}</h1>{{ with $stamp }}<span class="update-date">{{ . }}</span>{{ end }}</header>
+<article class="wrap content-section entry-body">{{ partial "content.html" $body }}</article>
 {{ end }}
