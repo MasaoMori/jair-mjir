@@ -1,1 +1,50 @@
-body.page:not(.home) #main .content-hero{padding-top:32px;padding-bottom:24px}body.page:not(.home) #main .content-hero h1{font-size:32px;line-height:1.5;margin-top:0;margin-bottom:0;overflow-wrap:anywhere}@media(max-width:700px){body.page:not(.home) #main .content-hero{padding-top:24px;padding-bottom:22px}body.page:not(.home) #main .content-hero h1{font-size:28px}}
+#main > .breadcrumbs { padding-block: 14px 10px; }
+#main :is(.content-hero, .author-hero) { padding-block: 8px 12px; }
+#main :is(.content-hero, .author-hero, .jm-hero) h1 {
+  font-size: 28px;
+  line-height: 1.4;
+  margin-block: 0;
+  overflow-wrap: anywhere;
+}
+#main :is(.kicker, .jm-eyebrow) { margin-bottom: 6px; }
+#main > .content-hero + .content-section,
+#main > .jair-membership {
+  margin-top: 12px;
+  padding-top: 18px;
+}
+#main > .entry-body h2 { font-size: 20px; }
+#main > .entry-body > h2:first-child { margin-top: 0; }
+
+#main .dated-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5px 20px;
+}
+#main .dated-title time {
+  margin-left: auto;
+  color: #53677e;
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  #main :is(.content-hero, .author-hero, .jm-hero) h1 { font-size: 22px; }
+  #main > .entry-body h2 { font-size: 18px; }
+  #main .dated-title { flex-direction: column; align-items: stretch; }
+  #main .dated-title time { margin-left: 0; font-size: 13px; }
+}
+
+/* 入会案内は専用スタイルの優先指定に合わせる */
+#main > .jair-membership.jm-white {
+  margin-top: 12px !important;
+  padding-top: 18px !important;
+}
+#main .jair-membership .jm-hero h1 {
+  font-size: 28px !important;
+  margin-bottom: 6px !important;
+}
+@media (max-width: 640px) {
+  #main .jair-membership .jm-hero h1 { font-size: 22px !important; }
+}

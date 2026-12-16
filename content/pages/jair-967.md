@@ -4,6 +4,7 @@ url: "/研究会日程/"
 wp_id: "967"
 origin: "jair"
 nav_section: "meetings"
+updated: "2026-12-04"
 ---
 
 ## 研究会の参加および発表について
@@ -17,8 +18,6 @@ nav_section: "meetings"
 ### 2026年度
 
 対面とオンラインを併用するハイブリッド形式で開催を予定しています。
-
-最終更新　2026年12月4日
 
 <style>
 .jair-program-2026 .jair-meeting { margin: 1em 0; padding: 1em; border: 1px solid #d2e0ea; border-radius: 4px; overflow-wrap: anywhere; }

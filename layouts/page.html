@@ -1,5 +1,8 @@
 {{ define "main" }}
 <div class="wrap breadcrumbs"><a href="{{ site.Home.RelPermalink }}">JAIR</a><span>/</span>{{ .Title }}</div>
-<header class="wrap content-hero"><h1>{{ .Title }}</h1></header>
+<header class="wrap content-hero{{ with .Params.updated }} dated-title{{ end }}">
+  <h1>{{ .Title }}</h1>
+  {{ with .Params.updated }}<time datetime="{{ . }}">最終更新日：{{ time.Format "2006年1月2日" . }}</time>{{ end }}
+</header>
 <article class="wrap content-section entry-body">{{ partial "content.html" .Content }}</article>
 {{ end }}
