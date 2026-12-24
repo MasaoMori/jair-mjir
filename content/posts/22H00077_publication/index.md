@@ -1,7 +1,7 @@
 ---
 title: "新刊のご案内 「AI時代における大学IRの理論と実践」"
 date: 2026-12-24
-news_category: ["お知らせ"]
+news_category: "related"
 author: "森 雅生"
 ---
 東京科学大学の森です。
