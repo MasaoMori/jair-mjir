@@ -1,8 +1,6 @@
 ---
 title: "研究会日程"
 url: "/研究会日程/"
-wp_id: "967"
-origin: "jair"
 nav_section: "meetings"
 ---
 
