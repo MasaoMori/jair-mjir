@@ -11,7 +11,7 @@
 
 1. https://github.com/MasaoMori/jair-mjir を開き、`content/posts/`(投稿)または `content/pages/`(固定ページ)のフォルダへ移動する。
 2. 右上の **Add file → Create new file** を押す。
-3. 名前の欄に `mjir2027-call/index.md` と入力する。`/` を入れると、フォルダ(`mjir2027-call`)が自動で作られる。フォルダ名が公開URLの一部になる(英数字とハイフンがよい)。
+3. 名前の欄に、例えば `mjir2027-call/index.md` と入力する（`mjir2027-call`はサンプルの名前）。`/` を入れると、フォルダ(`mjir2027-call`)が自動で作られる。フォルダ名が公開URLの一部になる(英数字とハイフンがよい)。
 4. 本文の欄に、front matter と本文を書く(書き方は下の「お知らせ(投稿)を追加する」)。
 5. 右上の **Commit changes…** を押し、メッセージ(例: `お知らせ: MJIR2027 発表募集`)を書いて、**Commit directly to the `main` branch** を選んで **Commit changes**。
    - 公開前に確認したいときは、**Create a new branch for this commit and start a pull request** を選ぶ。プルリクエストが作られ、内容を確認してから **Merge pull request** で `main` に統合すると公開される。
